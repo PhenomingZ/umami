@@ -207,7 +207,11 @@ if (isProd && cloudMode) {
 
 /** @type {import('next').NextConfig} */
 export default withNextIntl({
-  outputFileTracingIncludes: { '/*': ['./certs/supabase-root-2021.crt'] },
+  outputFileTracingIncludes: {
+    '/*': ['./certs/supabase-root-2021.crt'],
+    '/api/send': ['./geo/GeoLite2-City.mmdb'],
+    '/api/record': ['./geo/GeoLite2-City.mmdb'],
+  },
   reactStrictMode: false,
   devIndicators: {
     position: 'bottom-right',
