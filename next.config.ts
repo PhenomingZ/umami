@@ -207,6 +207,7 @@ if (isProd && cloudMode) {
 
 /** @type {import('next').NextConfig} */
 export default withNextIntl({
+  outputFileTracingIncludes: { '/*': ['./certs/supabase-root-2021.crt'] },
   reactStrictMode: false,
   devIndicators: {
     position: 'bottom-right',
